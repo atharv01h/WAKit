@@ -1,8 +1,6 @@
 name: Update WAProto
 
 on:
-  schedule:
-    - cron: '10 1 * * 0'
   workflow_dispatch:
 
 concurrency:
